@@ -1,0 +1,3 @@
+Ce dépôt contient les livrables du TP2 en biologie open source : analyse de séquences et phylogénie avec Biopython (Analyse_TP2.ipynb, arbre.nwk), modélisation cinétique avec COPASI (modele_ABC.xml), comptage de particules sous Fiji et cartographie sous QGIS (observations.csv, station.csv).
+Pour reproduire l'analyse Python, installez les dépendances (biopython, numpy, scipy, matplotlib, pandas) puis exécutez toutes les cellules de Analyse_TP2.ipynb dans Jupyter ou VS Code.
+Les visualisations et fichiers de sortie (courbes COPASI, capture Fiji et carte QGIS) sont inclus dans le dépôt avec une licence MIT.
